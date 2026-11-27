@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1120" width="1400" height="1120">
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round"/></marker><marker id="block" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1.5 L11,6 L1,10.5 Z" fill="context-stroke" stroke="none"/></marker></defs>
+<rect width="1400" height="1120" fill="#FFFFFF"/>
+<text x="55" y="52" font-size="25" font-weight="700" fill="#1B1F24" font-family="Helvetica, Arial, sans-serif">RotaBoa — Diagrama de Componentes</text>
+<text x="55" y="76" font-size="13.5" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">App de delivery de comida · visão de alto nível dos módulos e das interfaces entre eles</text>
+<line x1="55" y1="92" x2="1345" y2="92" stroke="#D5DAE1"/>
+<path d="M310 206 L310 228 L560 228 L560 250" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M600 206 L600 250" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M890 206 L890 228 L640 228 L640 250" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M600 302 L600 345" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M157 407 L157 455" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M334 407 L334 455" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M511 407 L511 455" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M688 407 L688 455" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M865 407 L865 455" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M1042 407 L1042 455" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M157 551 L157 640" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M334 551 L334 640" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M511 551 L511 640" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M688 551 L688 640" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M865 551 L865 640" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M1042 551 L1042 640" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M1120 480 L1145 480 L1145 293 L1170 293" fill="none" stroke="#5A626E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M510 551 L510 590 L600 590 L600 800" fill="none" stroke="#B08608" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M700 551 L700 600 L777 600 L777 800" fill="none" stroke="#B08608" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M1000 551 L1000 600 L954 600 L954 800" fill="none" stroke="#B08608" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M350 862 L350 910" fill="none" stroke="#B08608" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M770 862 L770 910" fill="none" stroke="#B08608" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="185" y="130" width="250" height="76" rx="4" fill="#F2F4F7" stroke="#8A94A6" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="409" y="138" width="16" height="12" rx="1"/><rect x="405" y="140" width="8" height="3.2"/><rect x="405" y="145" width="8" height="3.2"/></g>
+<text x="310.0" y="147" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="310.0" y="163" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">App do Cliente</text>
+<text x="310.0" y="179" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">iOS e Android</text>
+<rect x="475" y="130" width="250" height="76" rx="4" fill="#F2F4F7" stroke="#8A94A6" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="699" y="138" width="16" height="12" rx="1"/><rect x="695" y="140" width="8" height="3.2"/><rect x="695" y="145" width="8" height="3.2"/></g>
+<text x="600.0" y="147" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="600.0" y="163" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">App do Entregador</text>
+<text x="600.0" y="179" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">iOS e Android</text>
+<rect x="765" y="130" width="250" height="76" rx="4" fill="#F2F4F7" stroke="#8A94A6" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="989" y="138" width="16" height="12" rx="1"/><rect x="985" y="140" width="8" height="3.2"/><rect x="985" y="145" width="8" height="3.2"/></g>
+<text x="890.0" y="147" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="890.0" y="163" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Portal do Restaurante</text>
+<text x="890.0" y="179" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">web</text>
+<rect x="1170" y="250" width="190" height="86" rx="4" fill="#F7F8FA" stroke="#B8C0CC" stroke-width="1.8"/>
+<text x="1265.0" y="267" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;sistema externo&#187;</text>
+<text x="1265.0" y="283" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">API de Mapas e Rotas</text>
+<text x="1265.0" y="299" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">geocodificação,</text>
+<text x="1265.0" y="312" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">rota e ETA</text>
+<rect x="500" y="250" width="200" height="52" rx="4" fill="#FFF0E5" stroke="#E08A3C" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="674" y="258" width="16" height="12" rx="1"/><rect x="670" y="260" width="8" height="3.2"/><rect x="670" y="265" width="8" height="3.2"/></g>
+<text x="600.0" y="269" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Load Balancer</text>
+<text x="600.0" y="285" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">réplicas do gateway</text>
+<rect x="80" y="345" width="1040" height="62" rx="4" fill="#E7F6EC" stroke="#4FA26B" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="1094" y="353" width="16" height="12" rx="1"/><rect x="1090" y="355" width="8" height="3.2"/><rect x="1090" y="360" width="8" height="3.2"/></g>
+<text x="600.0" y="362" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="600.0" y="378" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">API Gateway</text>
+<text x="600.0" y="394" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">porta única: autentica o token, aplica rate limit e roteia para o serviço dono do assunto</text>
+<rect x="80" y="455" width="155" height="96" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="209" y="463" width="16" height="12" rx="1"/><rect x="205" y="465" width="8" height="3.2"/><rect x="205" y="470" width="8" height="3.2"/></g>
+<text x="157.5" y="472" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="157.5" y="488" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de</text>
+<text x="157.5" y="503" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Autenticação</text>
+<text x="157.5" y="519" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">cadastro, login e token</text>
+<rect x="257" y="455" width="155" height="96" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="386" y="463" width="16" height="12" rx="1"/><rect x="382" y="465" width="8" height="3.2"/><rect x="382" y="470" width="8" height="3.2"/></g>
+<text x="334.5" y="472" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="334.5" y="488" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de</text>
+<text x="334.5" y="503" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Catálogo</text>
+<text x="334.5" y="519" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">restaurantes, cardápios</text>
+<text x="334.5" y="532" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">e preços</text>
+<rect x="434" y="455" width="155" height="96" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="563" y="463" width="16" height="12" rx="1"/><rect x="559" y="465" width="8" height="3.2"/><rect x="559" y="470" width="8" height="3.2"/></g>
+<text x="511.5" y="472" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="511.5" y="488" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de</text>
+<text x="511.5" y="503" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Pedidos</text>
+<text x="511.5" y="519" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">carrinho, checkout</text>
+<text x="511.5" y="532" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">e ciclo do pedido</text>
+<rect x="611" y="455" width="155" height="96" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="740" y="463" width="16" height="12" rx="1"/><rect x="736" y="465" width="8" height="3.2"/><rect x="736" y="470" width="8" height="3.2"/></g>
+<text x="688.5" y="472" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="688.5" y="488" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de</text>
+<text x="688.5" y="503" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Pagamentos</text>
+<text x="688.5" y="519" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">autoriza, captura</text>
+<text x="688.5" y="532" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">e estorna</text>
+<rect x="788" y="455" width="155" height="96" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="917" y="463" width="16" height="12" rx="1"/><rect x="913" y="465" width="8" height="3.2"/><rect x="913" y="470" width="8" height="3.2"/></g>
+<text x="865.5" y="472" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="865.5" y="488" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de</text>
+<text x="865.5" y="503" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Rastreamento</text>
+<text x="865.5" y="519" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">posição do entregador</text>
+<text x="865.5" y="532" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">em tempo real</text>
+<rect x="965" y="455" width="155" height="96" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="1094" y="463" width="16" height="12" rx="1"/><rect x="1090" y="465" width="8" height="3.2"/><rect x="1090" y="470" width="8" height="3.2"/></g>
+<text x="1042.5" y="472" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="1042.5" y="488" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de</text>
+<text x="1042.5" y="503" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Entregas</text>
+<text x="1042.5" y="519" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">despacho: casa pedido</text>
+<text x="1042.5" y="532" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">com entregador</text>
+<g fill="#F3EEFF" stroke="#8E74D6" stroke-width="1.6"><path d="M80 649 L80 715 A77.5 9 0 0 0 235 715 L235 649 Z"/><ellipse cx="157.5" cy="649" rx="77.5" ry="9"/></g>
+<text x="157.5" y="663" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;database&#187;</text>
+<text x="157.5" y="679" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">BD Usuários</text>
+<text x="157.5" y="695" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PostgreSQL</text>
+<g fill="#F3EEFF" stroke="#8E74D6" stroke-width="1.6"><path d="M257 649 L257 715 A77.5 9 0 0 0 412 715 L412 649 Z"/><ellipse cx="334.5" cy="649" rx="77.5" ry="9"/></g>
+<text x="334.5" y="663" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;database&#187;</text>
+<text x="334.5" y="679" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">BD Catálogo</text>
+<text x="334.5" y="695" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PostgreSQL</text>
+<g fill="#F3EEFF" stroke="#8E74D6" stroke-width="1.6"><path d="M434 649 L434 715 A77.5 9 0 0 0 589 715 L589 649 Z"/><ellipse cx="511.5" cy="649" rx="77.5" ry="9"/></g>
+<text x="511.5" y="663" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;database&#187;</text>
+<text x="511.5" y="679" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">BD Pedidos</text>
+<text x="511.5" y="695" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PostgreSQL</text>
+<rect x="611" y="640" width="155" height="84" rx="4" fill="#F7F8FA" stroke="#B8C0CC" stroke-width="1.8"/>
+<text x="688.5" y="657" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;externo&#187;</text>
+<text x="688.5" y="673" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Provedor de</text>
+<text x="688.5" y="688" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Pagamento</text>
+<text x="688.5" y="704" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">adquirente (PCI-DSS)</text>
+<g fill="#FFF0E5" stroke="#E08A3C" stroke-width="1.6"><path d="M788 649 L788 715 A77.5 9 0 0 0 943 715 L943 649 Z"/><ellipse cx="865.5" cy="649" rx="77.5" ry="9"/></g>
+<text x="865.5" y="663" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;database&#187;</text>
+<text x="865.5" y="679" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Cache</text>
+<text x="865.5" y="694" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Geoespacial</text>
+<text x="865.5" y="710" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Redis — última posição</text>
+<g fill="#F3EEFF" stroke="#8E74D6" stroke-width="1.6"><path d="M965 649 L965 715 A77.5 9 0 0 0 1120 715 L1120 649 Z"/><ellipse cx="1042.5" cy="649" rx="77.5" ry="9"/></g>
+<text x="1042.5" y="663" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;database&#187;</text>
+<text x="1042.5" y="679" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">BD Entregas</text>
+<text x="1042.5" y="695" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PostgreSQL</text>
+<rect x="80" y="800" width="1040" height="62" rx="4" fill="#FFF6E0" stroke="#D6A419" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="1094" y="808" width="16" height="12" rx="1"/><rect x="1090" y="810" width="8" height="3.2"/><rect x="1090" y="815" width="8" height="3.2"/></g>
+<text x="600.0" y="817" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="600.0" y="833" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Barramento de Eventos</text>
+<text x="600.0" y="849" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PedidoCriado · PagamentoAprovado · PedidoDespachado · EntregaConcluida</text>
+<rect x="200" y="910" width="300" height="88" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="474" y="918" width="16" height="12" rx="1"/><rect x="470" y="920" width="8" height="3.2"/><rect x="470" y="925" width="8" height="3.2"/></g>
+<text x="350.0" y="927" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="350.0" y="943" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de Notificações</text>
+<text x="350.0" y="959" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">push, e-mail e SMS para as</text>
+<text x="350.0" y="972" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">três pontas do pedido</text>
+<rect x="620" y="910" width="300" height="88" rx="4" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.8"/>
+<g stroke="#5A626E" stroke-width="1.2" fill="#FFFFFF"><rect x="894" y="918" width="16" height="12" rx="1"/><rect x="890" y="920" width="8" height="3.2"/><rect x="890" y="925" width="8" height="3.2"/></g>
+<text x="770.0" y="927" font-size="10" font-style="italic" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">&#171;component&#187;</text>
+<text x="770.0" y="943" font-size="12.5" font-weight="700" fill="#1B1F24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Serviço de Analytics</text>
+<text x="770.0" y="959" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">tempo de entrega, cancelamento</text>
+<text x="770.0" y="972" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">e painel do restaurante</text>
+<rect x="417.2" y="219.2" width="35.7" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="435.0" y="229.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">HTTPS</text>
+<rect x="582.2" y="219.2" width="35.7" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="600.0" y="229.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">HTTPS</text>
+<rect x="747.2" y="219.2" width="35.7" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="765.0" y="229.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">HTTPS</text>
+<rect x="556.5" y="314.8" width="87.0" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="600.0" y="325.2" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">distribui carga</text>
+<rect x="118.7" y="422.2" width="76.7" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="157.0" y="432.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">IAutenticacao</text>
+<rect x="305.9" y="422.2" width="56.2" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="334.0" y="432.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">ICatalogo</text>
+<rect x="485.5" y="422.2" width="51.0" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="511.0" y="432.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">IPedidos</text>
+<rect x="654.8" y="422.2" width="66.4" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="688.0" y="432.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">IPagamentos</text>
+<rect x="826.7" y="422.2" width="76.7" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="865.0" y="432.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">IRastreamento</text>
+<rect x="1013.9" y="422.2" width="56.2" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="1042.0" y="432.8" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">IEntregas</text>
+<rect x="144.3" y="586.8" width="25.4" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="157.0" y="597.2" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">SQL</text>
+<rect x="321.3" y="586.8" width="25.4" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="334.0" y="597.2" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">SQL</text>
+<rect x="498.3" y="586.8" width="25.4" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="511.0" y="597.2" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">SQL</text>
+<rect x="654.8" y="580.5" width="66.4" height="30.0" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="688.0" y="591.0" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">API externa</text><text x="688.0" y="603.5" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">HTTPS</text>
+<rect x="813.8" y="586.8" width="102.3" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="865.0" y="597.2" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">GEOADD / GEOSEARCH</text>
+<rect x="1029.3" y="586.8" width="25.4" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="1042.0" y="597.2" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">SQL</text>
+<rect x="1117.3" y="415.0" width="61.3" height="30.0" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="1148.0" y="425.5" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">rota e ETA</text><text x="1148.0" y="438.0" font-size="9.5" fill="#5A626E" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">HTTPS</text>
+<rect x="564.2" y="756.2" width="71.6" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="600.0" y="766.8" font-size="9.5" fill="#B08608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PedidoCriado</text>
+<rect x="728.4" y="756.2" width="97.2" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="777.0" y="766.8" font-size="9.5" fill="#B08608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">PagamentoAprovado</text>
+<rect x="908.0" y="756.2" width="92.1" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="954.0" y="766.8" font-size="9.5" fill="#B08608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">EntregaConcluida</text>
+<rect x="327.0" y="877.2" width="45.9" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="350.0" y="887.8" font-size="9.5" fill="#B08608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">consome</text>
+<rect x="747.0" y="877.2" width="45.9" height="17.5" fill="#FFFFFF" fill-opacity="0.93" rx="2"/><text x="770.0" y="887.8" font-size="9.5" fill="#B08608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">consome</text>
+<rect x="80" y="734" width="450" height="52" rx="3" fill="#FDECEC" stroke="#C9302C" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="92" y="756" font-size="10" fill="#C9302C" font-family="Helvetica, Arial, sans-serif">O App do Entregador envia a posição a cada 5 s e o App do Cliente</text>
+<text x="92" y="772" font-size="10" fill="#C9302C" font-family="Helvetica, Arial, sans-serif">a recebe por WebSocket, pelo mesmo API Gateway.</text>
+<line x1="55" y1="1022" x2="1345" y2="1022" stroke="#D5DAE1"/>
+<text x="55" y="1040" font-size="11" font-weight="700" fill="#1B1F24" font-family="Helvetica, Arial, sans-serif">Legenda</text>
+<path d="M55 1056 L85 1056" stroke="#5A626E" stroke-width="1.6" fill="none" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="93" y="1060" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">dependência síncrona (o componente usa a interface do destino)</text>
+<path d="M55 1075 L85 1075" stroke="#B08608" stroke-width="1.6" fill="none" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="93" y="1079" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">evento assíncrono (publica / consome)</text>
+<rect x="55" y="1087" width="22" height="14" rx="2" fill="#F2F4F7" stroke="#8A94A6" stroke-width="1.4"/>
+<text x="93" y="1098" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">aplicação cliente</text>
+<rect x="55" y="1106" width="22" height="14" rx="2" fill="#E7F6EC" stroke="#4FA26B" stroke-width="1.4"/>
+<text x="93" y="1117" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">porta única de entrada</text>
+<rect x="670.0" y="1049" width="22" height="14" rx="2" fill="#EEF4FF" stroke="#6C8EBF" stroke-width="1.4"/>
+<text x="708.0" y="1060" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">serviço de domínio</text>
+<rect x="670.0" y="1068" width="22" height="14" rx="2" fill="#F3EEFF" stroke="#8E74D6" stroke-width="1.4"/>
+<text x="708.0" y="1079" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">dado / armazenamento</text>
+<rect x="670.0" y="1087" width="22" height="14" rx="2" fill="#FFF0E5" stroke="#E08A3C" stroke-width="1.4"/>
+<text x="708.0" y="1098" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">infraestrutura (cache, balanceador)</text>
+<rect x="670.0" y="1106" width="22" height="14" rx="2" fill="#F7F8FA" stroke="#B8C0CC" stroke-width="1.4"/>
+<text x="708.0" y="1117" font-size="10" fill="#5A626E" font-family="Helvetica, Arial, sans-serif">sistema de terceiros</text>
+</svg>
